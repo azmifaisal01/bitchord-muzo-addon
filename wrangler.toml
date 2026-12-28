@@ -1,0 +1,12 @@
+name = "bitchord-muzo-addon"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+MUZO_API_BASE = "https://data.kouzu.in"
+# Optional: override the default 3 Muzo CDN workers (comma-separated)
+# MUZO_CDN_INSTANCES = "https://broken-sunset-356a.veltrix620.workers.dev,https://calm-bread-1e03.muzom4andlossless.workers.dev,https://odd-frog-5512.antig9469.workers.dev"
+
+# Secrets (DO NOT put real values in this file — use `wrangler secret put`):
+#   wrangler secret put MUZO_API_KEY
+#   wrangler secret put ADDON_SECRET
